@@ -12,3 +12,13 @@ Na sequência, utilizamos a técnica de Enumeração SMB e Password Spraying.
 As mesmas vulnerabilidades (senhas fracas) foram detectadas em todas as atividades deste laboratório, recomendando a utilização de senhas fortes e imprevisíveis.
 
 **Recomendações de Mitigação e Defesa**: Para defender um servidor real contra cada ataque testado faz-se necessário: a utilização de senhas fortes e diferentes para aplicações distintas, uso de MFA, configuração de Rate Limiting, Fail2Ban, desativação de protocolos legados como FTP sem criptografia ou SMB antigo.
+
+## Principais comandos utilizados no laboratório:
+
+Enumeração de portas e serviços
+bash
+nmap -sV -p 21,22,80,139,445 192.168.56.102
+
+Força bruta no serviço FTP com Medusa
+bash
+medusa 
